@@ -1,0 +1,5 @@
+date,plant,material,consumption_tonnes
+2024-08-01,Bhilai (BSP),Coking Coal Mid-Vol,5000
+# ... Add at least 30 days of data here ...
+# Valid Plants: 'Bhilai (BSP)', 'Rourkela (RSP)', 'Bokaro (BSL)', 'Durgapur (DSP)', 'IISCO (ISP)'
+# Valid Materials: 'Coking Coal Mid-Vol', 'Coking Coal Premium', 'Limestone', 'Dolomite', 'PCI Coal'
